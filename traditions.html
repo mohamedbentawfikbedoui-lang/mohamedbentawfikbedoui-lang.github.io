@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrimoine du Djérid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-djerid">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌴 Le Djérid</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="oasis.html">Les Oasis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="architecture.html">L'Architecture</a></li>
+                    <li class="nav-item"><a class="nav-link" href="traditions.html">Traditions</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container py-5">
+        <h1 class="title-djerid text-center mb-4">Les traditions uniques</h1>
+        <p class="text-center lead max-width-600 mx-auto">
+            C’est une région riche en traditions séculaires, où l'artisanat du palmier et les chants soufis témoignent d'un patrimoine culturel profondément enraciné.
+        </p>
+        <div class="row mt-5">
+            <div class="col-md-8 mx-auto text-center">
+                <div class="main-img-container mb-3 shadow rounded overflow-hidden">
+                    <img id="main-gallery-img" src="../img/artisanat.jpg" class="img-fluid" alt="Palmeraie active">
+                </div>
+                <h4 id="image-caption" class="text-muted italic">L'univers du sud</h4>               
+                <div class="d-flex justify-content-center gap-2 mt-4">
+                   <img class="img-thumbnail thumb" src="../img/artisanat.jpg" alt="La vannerie" onclick="changeImage(this)">
+                   <img class="img-thumbnail thumb" src="../img/oasis03.jpg" alt="Féstival international des oasis de Tozeur" onclick="changeImage(this)">
+                   <img class="img-thumbnail thumb" src="../img/oasis06.jpg" alt="La Calèche de tozeur" onclick="changeImage(this)">
+                   <img class="img-thumbnail thumb" src="../img/elhamma.jpg" alt="Source d'eau chaud naturel El-Hamma du Djérid" onclick="changeImage(this)">
+                   <img class="img-thumbnail thumb" src="../img/chot.jpg" alt="Chott d'Eldjérid" onclick="changeImage(this)">
+                   <img class="img-thumbnail thumb" src="../img/chevalier.jpg" alt="Les chevaliers de Tozeur" onclick="changeImage(this)">
+                   <img class="img-thumbnail thumb" src="../img/zarbia.jpg" alt="L'artisanat du tapis au Djerid est un savoir-faire ancestral" onclick="changeImage(this)">
+                </div>
+            </div>
+        </div>
+    </main>
+     <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">Patrimoine du Djérid</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../java/script.js"></script>
+</body>
+</html>
