@@ -1,0 +1,57 @@
+:root {
+    --primary-sand: #d4a373;
+    --dark-sand: #a98467;
+    --oasis-green: #588157;
+}
+.bg-djerid {
+    background-color: var(--dark-sand) !important;
+}
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('../img/premier.jpg') no-repeat center center;
+    background-size: cover;
+    height: 60vh;
+}
+.title-djerid {
+    color: var(--dark-sand);
+    font-weight: bold;
+    border-bottom: 3px solid var(--primary-sand);
+    display: inline-block;
+    padding-bottom: 8px;
+}
+.text-djerid-color {
+    color: var(--dark-sand);
+}
+.card-djerid {
+    transition: 0.3s ease-in-out;
+}
+.card-djerid:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+.btn-outline-djerid {
+    color: var(--dark-sand);
+    border-color: var(--dark-sand);
+}
+.btn-outline-djerid:hover {
+    background-color: var(--dark-sand);
+    color: white;
+}
+.main-img-container img {
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+.thumb {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.2s;
+}
+.thumb:hover, .thumb.active {
+    opacity: 1;
+    border-color: var(--primary-sand) !important;
+    border-width: 2px;
+}
